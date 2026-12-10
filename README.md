@@ -57,6 +57,12 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, SQLite, SQL, SciPy, Google Colab and
 ## Reproducibility
 The repository includes the cleaning script, cleaned data, SQLite database, SQL queries and analysis notebooks.
 
+## Live Dashboard
+
+Explore the interactive Child Malnutrition Dashboard:
+
+[Open Live Dashboard](https://plp-capstone-c-rachael-hinga-rvcurcajyvtqoty9p5xgnh.streamlit.app/)
+
 ## Author
 Rachael Hinga
 
