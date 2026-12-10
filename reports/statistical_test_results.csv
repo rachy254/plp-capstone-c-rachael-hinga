@@ -1,0 +1,2 @@
+Test,Rural_Observations,Urban_Observations,Rural_Mean_Stunting,Urban_Mean_Stunting,T_Statistic,P_Value,Conclusion
+Welch's independent t-test,307,306,37.58336263843648,26.2937795751634,13.773511370614267,1.1792146723770308e-37,Statistically significant difference at 5% level

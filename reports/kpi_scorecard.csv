@@ -1,0 +1,6 @@
+KPI,Value_Percent,Definition
+Average Stunting,32.96503133351293,Mean stunting prevalence across available records
+Average Wasting,8.015117204783259,Mean wasting prevalence across available records
+Average Underweight,18.52922982739875,Mean underweight prevalence across available records
+Rural-Urban Stunting Gap,11.289583063273085,Rural average minus urban average stunting
+Poorest-Richest Stunting Gap,19.28023852173913,WQ1 average minus WQ5 average stunting
