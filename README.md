@@ -63,6 +63,10 @@ Explore the interactive Child Malnutrition Dashboard:
 
 [Open Live Dashboard](https://plp-capstone-c-rachael-hinga-rvcurcajyvtqoty9p5xgnh.streamlit.app/)
 
+## Capstone Presentation
+
+**Project Presentation Video:** [Watch Rachael Hinga's Capstone Presentation](https://drive.google.com/file/d/18p8jvCeB3wgBlyY9J9Vbj-hMw3s7sL8x/view?usp=sharing)
+
 ## Author
 Rachael Hinga
 
